@@ -99,3 +99,9 @@ Made with ❤️ in Jessore, Bangladesh 🇧🇩
 [![Khan's Kitchen Restaurant Demo live site screenshot](https://api.microlink.io/?url=https%3A%2F%2Fholleshakilkhan-bit.github.io%2Frestaurant-demo%2F&screenshot=true&meta=false&embed=screenshot.url)](https://holleshakilkhan-bit.github.io/restaurant-demo/)
 
 *Live screenshot of [holleshakilkhan-bit.github.io/restaurant-demo](https://holleshakilkhan-bit.github.io/restaurant-demo/) — click the image to open the live demo.*
+
+## Automation
+
+<!-- automation-note:start -->
+> Automation note: CI code testing, code quality checks, CodeQL security scanning and Dependabot dependency updates are enabled via GitHub Actions. Last automated README check: 2026-12-17 (UTC).
+<!-- automation-note:end -->
